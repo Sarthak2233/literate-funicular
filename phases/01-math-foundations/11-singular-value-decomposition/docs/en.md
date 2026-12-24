@@ -3,7 +3,7 @@
 > SVD is the Swiss Army knife of linear algebra. Every matrix has one. Every data scientist needs one.
 
 **Type:** Build
-**Languages:** Python, Julia
+**Languages:** Python
 **Prerequisites:** Phase 1, Lessons 01 (Linear Algebra Intuition), 02 (Vectors & Matrices Operations), 03 (Matrix Transformations)
 **Time:** ~120 minutes
 

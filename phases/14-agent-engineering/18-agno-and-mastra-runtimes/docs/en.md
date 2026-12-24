@@ -3,7 +3,7 @@
 > Agno (Python) and Mastra (TypeScript) are the 2026 production-runtime pairing. Agno aims at microsecond agent instantiation and stateless FastAPI backends. Mastra ships agents, tools, workflows, unified model routing, and composite storage on the Vercel AI SDK substrate.
 
 **Type:** Learn
-**Languages:** Python, TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 · 01 (Agent Loop), Phase 14 · 13 (LangGraph)
 **Time:** ~45 minutes
 

@@ -3,7 +3,7 @@
 > One agent hits a wall. The smart move is not a bigger agent - it is more agents.
 
 **Type:** Learn
-**Languages:** TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 (Agent Engineering)
 **Time:** ~60 minutes
 

@@ -3,7 +3,7 @@
 > A matrix is a machine that reshapes space. Learn what it does to every point, and you understand the whole transformation.
 
 **Type:** Build
-**Languages:** Python, Julia
+**Languages:** Python
 **Prerequisites:** Phase 1, Lessons 01-02 (Linear Algebra Intuition, Vectors & Matrices Operations)
 **Time:** ~75 minutes
 

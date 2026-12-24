@@ -3,7 +3,7 @@
 > Every neural network is just matrix multiplication with extra steps.
 
 **Type:** Build
-**Languages:** Python, Julia
+**Languages:** Python
 **Prerequisites:** Phase 1, Lesson 01 (Linear Algebra Intuition)
 **Time:** ~60 minutes
 

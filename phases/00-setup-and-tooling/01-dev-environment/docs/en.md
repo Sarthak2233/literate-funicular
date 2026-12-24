@@ -3,7 +3,7 @@
 > Your tools shape your thinking. Set them up once, set them up right.
 
 **Type:** Build
-**Languages:** Python, Node.js, Rust
+**Languages:** Python
 **Prerequisites:** None
 **Time:** ~45 minutes
 

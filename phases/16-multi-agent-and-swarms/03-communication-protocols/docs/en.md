@@ -3,7 +3,7 @@
 > Agents that can't speak the same language aren't a team. They're strangers shouting into the void.
 
 **Type:** Build
-**Languages:** TypeScript
+**Languages:** Python
 **Prerequisites:** Phase 14 (Agent Engineering), Lesson 16.01 (Why Multi-Agent)
 **Time:** ~120 minutes
 
